@@ -1,0 +1,20 @@
+# Robert Park Linton
+
+## Historical record notes
+
+- Published county histories give 8 July 1804 in Greencastle, Pennsylvania, as his birth and 8 March 1879 in Johnstown as his death. Sources: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 548–549](https://archive.org/details/historyofcambria01stor/page/548/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- The 1907 history lists him on the relief committee after the 1866 railway platform collapse at Johnstown. Sources: [Storey, History of Cambria County, vol. 1, pp. 450 and 455, platform collapse in 1866](https://archive.org/details/historyofcambria01stor/page/450/mode/1up).
+
+## Historical relationships
+
+- **Parent:** [John Linton (1773)](John-Linton-1773.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Parent:** [Ann Park](Ann-Park.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Spouse:** [Phebe Levergood](Phebe-Levergood.md). Marriage reported 31 December 1831. Source: [Storey, History of Cambria County (1907), vol. 1, pp. 548–549](https://archive.org/details/historyofcambria01stor/page/548/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Spouse:** [Ruth Buchanan](Ruth-Buchanan.md). Second household reported in county history. Source: [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Child:** [John Park Linton](John-Park-Linton.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Child:** [William Linton (cavalry captain)](William-Linton-cavalry-captain.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Child:** [Charlotte Linton](Charlotte-Linton.md). County history. Source: [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Child:** [Clara Linton](Clara-Linton.md). County history. Source: [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Child:** [Susan Linton](Susan-Linton.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+
+[Back to tree index](../README.md)

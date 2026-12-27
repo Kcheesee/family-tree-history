@@ -1,0 +1,14 @@
+# John Park Linton
+
+## Historical record notes
+
+- Historical county accounts date his birth to 26 January 1833 in Johnstown, Pennsylvania, and death to either 30 or 31 August 1892 (the published dates differ). Sources: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 39, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/39/mode/1up) · [Biographical and Portrait Cyclopedia of Cambria County (1896), John P. Linton, household and flood](https://genealogytrails.com/penn/cambria/bios2.html#:~:text=When%20they%20were%20first%20married).
+- Pennsylvania service registers document his service in the 3rd and 54th Pennsylvania Infantry in the Civil War, with discharge in February 1865. Sources: [Pennsylvania State Archives, 3rd Infantry, Company F, first row](https://www.phmc.state.pa.us/bah/dam/rg/di/r19-65RegisterPaVolunteers/r19-65Regt003/r19-65Regt003%20pg%2023.pdf) · [Pennsylvania State Archives, 3rd Infantry, facing page, first row](https://www.phmc.state.pa.us/bah/dam/rg/di/r19-65RegisterPaVolunteers/r19-65Regt003/r19-65Regt003%20pg%2024.pdf) · [Pennsylvania State Archives, 54th Infantry, field and staff, fourth row](https://www.phmc.state.pa.us/bah/dam/rg/di/r19-65RegisterPaVolunteers/r19-65Regt054/r19-65Regt054%20pg%201.pdf) · [Pennsylvania State Archives, 54th Infantry, promotion and discharge, fourth row](https://www.phmc.state.pa.us/bah/dam/rg/di/r19-65RegisterPaVolunteers/r19-65Regt054/r19-65Regt054%20pg%202.pdf).
+
+## Historical relationships
+
+- **Parent:** [Robert Park Linton](Robert-Park-Linton.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Parent:** [Phebe Levergood](Phebe-Levergood.md). County history. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 36, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/36/mode/1up) · [Storey, History of Cambria County (1907), vol. 1, pp. 550–551](https://archive.org/details/historyofcambria01stor/page/550/mode/1up).
+- **Spouse:** [Annie E King](Annie-E-King.md). Marriage reported on 16 April 1857. Source: [Henry Wilson Storey, History of Cambria County, Pennsylvania, 1907, vol. III, p. 39, Colonel John Park Linton. Compiled account](https://archive.org/details/historyofcambria03stor/page/39/mode/1up).
+
+[Back to tree index](../README.md)

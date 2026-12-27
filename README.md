@@ -1,0 +1,68 @@
+# Historical family tree
+
+A curated, source-linked public historical edition of a larger genealogy project. It contains **56 historical people** and **61 documented or historically reported family relationships**. Open the notes individually on GitHub, or clone/download this directory and open it as a vault in Obsidian.
+
+This edition includes historical civil, census, cemetery, military and published historical records. Dates inferred from ages are approximate. Published histories and indexes may be incomplete or mistaken; relevant uncertainty is noted. Citations point to public records or publicly indexed sources (some may require free registration). They are not uniformly independently re-transcribed for this release. No source images, private notes, addresses, personal contact information, or details of living or uncertain-status relatives are included. The public history is not the complete private family tree; omitted recent branches and unresolved leads are intentionally absent. No conclusion about citizenship, legal parentage or inheritance is implied.
+
+## People index
+
+- [Adam Hubley](People/Adam-Hubley.md)
+- [Alexander Black](People/Alexander-Black.md)
+- [Alexander Chisholm Black](People/Alexander-Chisholm-Black.md)
+- [Ann Park](People/Ann-Park.md)
+- [Anna Maria Roth](People/Anna-Maria-Roth.md)
+- [Annie E King](People/Annie-E-King.md)
+- [Antonio Mazzarella (Anthony Paige)](People/Antonio-Mazzarella-Anthony-Paige.md)
+- [Antonio Mazzarella (elder)](People/Antonio-Mazzarella-elder.md)
+- [Bernard Hubley (elder)](People/Bernard-Hubley-elder.md)
+- [Captain Alexander Hay](People/Captain-Alexander-Hay.md)
+- [Charles Garland](People/Charles-Garland.md)
+- [Charlotte Linton](People/Charlotte-Linton.md)
+- [Chisholm Garland](People/Chisholm-Garland.md)
+- [Clara Linton](People/Clara-Linton.md)
+- [Eliza McDowell](People/Eliza-McDowell.md)
+- [Friedrich Klenk](People/Friedrich-Klenk.md)
+- [George H Ennis Sr](People/George-H-Ennis-Sr.md)
+- [George Luick](People/George-Luick.md)
+- [George S King](People/George-S-King.md)
+- [Giovanni Mazzarella](People/Giovanni-Mazzarella.md)
+- [Giuseppa Addonizio](People/Giuseppa-Addonizio.md)
+- [Giuseppe Puzo](People/Giuseppe-Puzo.md)
+- [James Hay Black](People/James-Hay-Black.md)
+- [James Littell Black](People/James-Littell-Black.md)
+- [John Hay](People/John-Hay.md)
+- [John Linton (1773)](People/John-Linton-1773.md)
+- [John Linton (younger)](People/John-Linton-younger.md)
+- [John Park Linton](People/John-Park-Linton.md)
+- [Justin Christopher Luick](People/Justin-Christopher-Luick.md)
+- [Katharine McLain](People/Katharine-McLain.md)
+- [Lillie Agnes Chisholm](People/Lillie-Agnes-Chisholm.md)
+- [Louisa Linton](People/Louisa-Linton.md)
+- [Luisa Ambrosina](People/Luisa-Ambrosina.md)
+- [Margaret Fuchs](People/Margaret-Fuchs.md)
+- [Marie Louise Klenk](People/Marie-Louise-Klenk.md)
+- [Mary L Chisholm](People/Mary-L-Chisholm.md)
+- [Mary Linton](People/Mary-Linton.md)
+- [Mary Lucretia Garland](People/Mary-Lucretia-Garland.md)
+- [Mary Nelson Reid](People/Mary-Nelson-Reid.md)
+- [Paul David Liscomb](People/Paul-David-Liscomb.md)
+- [Peter Levergood (1755)](People/Peter-Levergood-1755.md)
+- [Peter Levergood (1785)](People/Peter-Levergood-1785.md)
+- [Phebe Levergood](People/Phebe-Levergood.md)
+- [Pietro Diorio](People/Pietro-Diorio.md)
+- [Robert Garland (1862)](People/Robert-Garland-1862.md)
+- [Robert Park Linton](People/Robert-Park-Linton.md)
+- [Ruth Buchanan](People/Ruth-Buchanan.md)
+- [Ruth Hay](People/Ruth-Hay.md)
+- [Samuel W Hay](People/Samuel-W-Hay.md)
+- [Sarah Ann Liscomb](People/Sarah-Ann-Liscomb.md)
+- [Susan Linton](People/Susan-Linton.md)
+- [Susannah Dorathy Appleton](People/Susannah-Dorathy-Appleton.md)
+- [Virginia Diorio](People/Virginia-Diorio.md)
+- [Vittorio Puzo](People/Vittorio-Puzo.md)
+- [William Chisholm](People/William-Chisholm.md)
+- [William Linton (cavalry captain)](People/William-Linton-cavalry-captain.md)
+
+## Using the sources
+
+Begin with a dated claim. Follow the linked record to see the source and distinguish a civil record, index or historical account from a later interpretation. Relationship links are bidirectional and can be followed in Obsidian’s graph or GitHub’s Markdown view.
